@@ -8,7 +8,7 @@ Proyek UAS mata kuliah **Pemrograman Berorientasi Objek (PBO)** — Kelompok 4, 
 ![XAMPP](https://img.shields.io/badge/XAMPP-phpMyAdmin-fb7a24?logo=xampp&logoColor=white)
 ![Status](https://img.shields.io/badge/uji%20black--box-13%2F13%20berhasil-brightgreen)
 
-![Beranda TiketHub](docs/screenshots/01-beranda.png)
+![Beranda TiketHub](assets/screenshots/01-beranda.png)
 
 ---
 
@@ -88,36 +88,36 @@ Warna yang sama dipakai di denah venue, kartu zona, pilih kursi, checkout, e-tik
 ### Beranda
 Daftar event berposter, kolom cari, filter kota, dan tombol tampilan grid/daftar.
 
-![Beranda](docs/screenshots/01-beranda.png)
+![Beranda](assets/screenshots/01-beranda.png)
 
 ### Login pembeli & admin
 Latar digelapkan saat pop-up terbuka. Pembeli cukup mengisi email, nama, dan no HP; admin masuk lewat tombol di bagian bawah pop-up.
 
 | Login pembeli | Login admin |
 |---|---|
-| ![Login pembeli](docs/screenshots/02-login-pembeli.png) | ![Login admin](docs/screenshots/03-login-admin.png) |
+| ![Login pembeli](assets/screenshots/02-login-pembeli.png) | ![Login admin](assets/screenshots/03-login-admin.png) |
 
 ### Detail event & denah venue
 Klik zona di denah untuk melihat harga, fasilitas, dan sisa tiket.
 
-![Detail event](docs/screenshots/04-detail-event.png)
+![Detail event](assets/screenshots/04-detail-event.png)
 
 ### Pilih kursi & checkout
 
 | Pilih kursi VIP | Checkout |
 |---|---|
-| ![Pilih kursi](docs/screenshots/05-pilih-kursi.png) | ![Checkout](docs/screenshots/06-checkout.png) |
+| ![Pilih kursi](assets/screenshots/05-pilih-kursi.png) | ![Checkout](assets/screenshots/06-checkout.png) |
 
 ### Pembayaran berhasil & e-tiket
 
 | Pembayaran berhasil | E-tiket (PNG) |
 |---|---|
-| ![Pembayaran berhasil](docs/screenshots/07-pembayaran-berhasil.png) | ![E-tiket](docs/screenshots/08-etiket.png) |
+| ![Pembayaran berhasil](assets/screenshots/07-pembayaran-berhasil.png) | ![E-tiket](assets/screenshots/08-etiket.png) |
 
 ### Panel admin
 Tabel bergaya zebra, baris menyala saat disorot, status LUNAS/DIBATALKAN sebagai pil berwarna.
 
-![Panel admin](docs/screenshots/09-panel-admin.png)
+![Panel admin](assets/screenshots/09-panel-admin.png)
 
 ---
 
@@ -188,17 +188,17 @@ Tabel bergaya zebra, baris menyala saat disorot, status LUNAS/DIBATALKAN sebagai
 ### Class diagram — hierarki tiket
 `Tiket` adalah kelas abstrak yang mengimplementasikan interface `Dicetak`. `TiketVIP` dan `TiketFestival` mewarisi `Tiket`, sedangkan `TiketEarlyBird` mewarisi `TiketFestival`. Objek tiket dibuat oleh `TiketFactory` sesuai kategori zona.
 
-![Class diagram hierarki tiket](docs/uml/class-diagram-tiket.png)
+![Class diagram hierarki tiket](assets/uml/class-diagram-tiket.png)
 
 ### Class diagram — entitas dan relasinya
 Satu `Transaksi` dimiliki satu `Pembeli`, untuk satu `EventKonser`, dan berisi satu atau lebih `Tiket`. Setiap `Tiket` berada di satu `Zona` yang memiliki `Kategori`.
 
-![Class diagram relasi](docs/uml/class-diagram-relasi.png)
+![Class diagram relasi](assets/uml/class-diagram-relasi.png)
 
 ### Arsitektur berlapis
 Antarmuka (`gui`) tidak mengakses database secara langsung, tetapi melalui `service` dan `dao`.
 
-![Arsitektur](docs/uml/arsitektur.png)
+![Arsitektur](assets/uml/arsitektur.png)
 
 ```mermaid
 flowchart LR
@@ -213,7 +213,7 @@ flowchart LR
 ### Entity Relationship Diagram (ERD)
 Lima tabel: `event`, `zona`, `pembeli`, `transaksi`, dan `tiket` (detail transaksi).
 
-![ERD](docs/uml/erd.png)
+![ERD](assets/uml/erd.png)
 
 | Tabel | Isi | Relasi |
 |---|---|---|
@@ -266,11 +266,11 @@ TIKETHUB-app/
 │   └── io/nayuki/qrcodegen/          library pembuat QR code (MIT)
 ├── assets/
 │   ├── logo.png
-│   └── poster/                       poster event (ye.jpg, lumina.jpg, revoist.jpg, ...)
+│   ├── poster/                       poster event (ye.jpg, lumina.jpg, revoist.jpg, ...)
+│   ├── screenshots/                  gambar tampilan aplikasi (untuk README)
+│   └── uml/                          class diagram, arsitektur, ERD (untuk README)
 ├── lib/                              taruh mysql-connector-j-x.x.x.jar di sini
-├── docs/
-│   ├── screenshots/                  gambar tampilan aplikasi
-│   └── uml/                          class diagram, arsitektur, ERD
+├── docs/                             laporan proyek
 ├── database.sql                      skema + data contoh
 ├── run.bat                           compile & jalankan (Windows)
 └── run_cek.bat                       cek JDK & driver JDBC
