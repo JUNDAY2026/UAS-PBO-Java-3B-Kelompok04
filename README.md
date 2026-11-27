@@ -8,7 +8,7 @@ Proyek UAS mata kuliah **Pemrograman Berorientasi Objek (PBO)** — Kelompok 4, 
 ![XAMPP](https://img.shields.io/badge/XAMPP-phpMyAdmin-fb7a24?logo=xampp&logoColor=white)
 ![Status](https://img.shields.io/badge/uji%20black--box-13%2F13%20berhasil-brightgreen)
 
-![Beranda TiketHub](assets/screenshots/01-beranda.png)
+![TiketHub — Sistem Penjualan Tiket Konser & Event](assets/thumbnail.jpg)
 
 ---
 
@@ -146,7 +146,7 @@ Tabel bergaya zebra, baris menyala saat disorot, status LUNAS/DIBATALKAN sebagai
 
 1. **Clone atau unduh repo ini**
    ```bash
-   git clone https://github.com/JUNDYGANTENG20/TIKETHUB-app.git
+   git clone https://github.com/JUNDYGANTENG20/UAS-PBO-Java-3B-Kelompok04.git
    ```
    Atau klik **Code → Download ZIP**, lalu ekstrak.
 
@@ -168,9 +168,8 @@ Tabel bergaya zebra, baris menyala saat disorot, status LUNAS/DIBATALKAN sebagai
    Buka `src/tikethub/Main.java` → klik **Run**.
 
 ### Alternatif tanpa VS Code (Windows)
-1. Taruh file `.jar` MySQL Connector/J di folder `lib/`.
-2. Double-click **`run_cek.bat`** untuk mengecek JDK dan driver.
-3. Double-click **`run.bat`** untuk menjalankan aplikasi. Program otomatis di-compile ke folder `out/` jika belum ada.
+1. Pastikan file `.jar` MySQL Connector/J ada di folder `lib/` (sudah disertakan di repo ini).
+2. Double-click **`run.bat`** untuk menjalankan aplikasi. Program otomatis di-compile ke folder `out/` jika belum ada.
    Setelah mengubah kode, jalankan `run.bat build` (atau hapus folder `out/`) agar di-compile ulang.
 
 ### Akun demo
@@ -228,7 +227,7 @@ Lima tabel: `event`, `zona`, `pembeli`, `transaksi`, dan `tiket` (detail transak
 ## 📁 Struktur Project
 
 ```
-TIKETHUB-app/
+UAS-PBO-Java-3B-Kelompok04/
 ├── src/
 │   ├── tikethub/
 │   │   ├── Main.java                 titik masuk aplikasi
@@ -269,11 +268,10 @@ TIKETHUB-app/
 │   ├── poster/                       poster event (ye.jpg, lumina.jpg, revoist.jpg, ...)
 │   ├── screenshots/                  gambar tampilan aplikasi (untuk README)
 │   └── uml/                          class diagram, arsitektur, ERD (untuk README)
-├── lib/                              taruh mysql-connector-j-x.x.x.jar di sini
+├── lib/                              mysql-connector-j (driver JDBC)
 ├── docs/                             laporan proyek
 ├── database.sql                      skema + data contoh
-├── run.bat                           compile & jalankan (Windows)
-└── run_cek.bat                       cek JDK & driver JDBC
+└── run.bat                           compile & jalankan (Windows)
 ```
 
 ---
