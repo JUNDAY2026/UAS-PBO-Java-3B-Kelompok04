@@ -403,3 +403,4 @@ Dari aplikasi: login admin → tab **Event** → pilih baris → isian **Poster*
 - Kode TiketHub dibuat oleh Kelompok 4 untuk keperluan tugas UAS PBO, dirilis dengan lisensi **MIT** (lihat file `LICENSE`).
 - Pembuat QR code: [QR Code generator](https://github.com/nayuki/QR-Code-generator) oleh Project Nayuki, lisensi MIT, berada di `src/io/nayuki/qrcodegen/`.
 - Nama event dan data di `database.sql` hanyalah data contoh untuk demo.
+- 
